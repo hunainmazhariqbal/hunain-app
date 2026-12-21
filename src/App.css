@@ -1,4 +1,4 @@
-* html, body, #root {
+/* * html, body, #root {
   height: 100%;
   margin: 0;
 }
@@ -54,4 +54,10 @@ width: 150px; ;
 }
 .button:hover {
   box-shadow: 0 0 30px #22c1c3;
-} 
+}  */
+.App {
+  height: auto;
+  width: auto;
+  display: grid;
+  place-items: center;
+}
